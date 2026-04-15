@@ -1,0 +1,5 @@
+Incase if di mo run sa pc nimo sir.
+
+dotnet workload restore
+dotnet build ToDoMaui_Listview/ToDoMaui_Listview.csproj -f net10.0-windows10.0.19041.0
+dotnet run --project ToDoMaui_Listview/ToDoMaui_Listview.csproj -f net10.0-windows10.0.19041.0
